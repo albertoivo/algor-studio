@@ -2,11 +2,13 @@
 
 > Estúdio independente de engenharia de software e criação de produtos digitais elegantes, escaláveis e inteligentes.
 
-A ALGOR STUDIO é uma empresa brasileira de tecnologia que concebe, arquiteta e constrói produtos digitais de alto padrão técnico e visual — sem restrição de nicho, atuando desde educação gamificada (EduTech) até gestão patrimonial assistida por inteligência artificial (FinTech).
+A ALGOR STUDIO é uma empresa brasileira de tecnologia que concebe, arquiteta e constrói produtos digitais de alto padrão técnico e visual — sem restrição de nicho, atuando desde educação gamificada (EduTech), produtividade acadêmica e certificações de TI até gestão patrimonial assistida por inteligência artificial (FinTech).
 
 ## Produtos Oficiais
 
 - [PyExplorer](https://pyexplorer.com.br): Jogo educativo gamificado para aprender programação Python nativo no navegador via WebAssembly (Pyodide), com desafios visuais em Turtle Graphics, 4 sagas épicas, 18 mundos, boss battles e suporte a PWA offline.
+- [ABNTizador](https://www.abntizador.com.br): Micro-SaaS para formatação automática de TCCs, monografias e dissertações nas normas ABNT NBR 14724, APA 7th Edition e Vancouver, com processamento 100% local no navegador via Web Workers e privacidade total (LGPD by design).
+- [CalibrExam](https://calibrexam.com): Plataforma global de simulados de certificação de TI (iniciando por AWS SAA-C03) com dissecação de distratores, destaque de gatilhos de enunciado, repetição espaçada FSRS calibrada por confiança, alternância instantânea EN/PT e rotas públicas estáticas Zero-DB.
 - [LogicKids](https://logickids.com.br): Plataforma gamificada de programação visual em blocos (Google Blockly) e desenvolvimento de pensamento computacional para escolas, professores e turmas escolares.
 - [Family Finance](https://www.algorstudio.com.br/#projeto-family-finance): Sistema de gestão patrimonial e inteligência financeira familiar com Conselho de Família IA movido pelo Google Gemini.
 

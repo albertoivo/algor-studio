@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="ce-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="ce-accent" x1="48" y1="48" x2="96" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#ce-bg)"/>
+  <!-- Anel de calibração aberto em C -->
+  <path d="M88 38.5A34 34 0 1 0 88 89.5" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <!-- Retículo sutil de precisão -->
+  <line x1="64" y1="22" x2="64" y2="31" stroke="#C7D2FE" stroke-width="4" stroke-linecap="round"/>
+  <line x1="64" y1="97" x2="64" y2="106" stroke="#C7D2FE" stroke-width="4" stroke-linecap="round"/>
+  <line x1="22" y1="64" x2="31" y2="64" stroke="#C7D2FE" stroke-width="4" stroke-linecap="round"/>
+  <!-- Check de calibração / prontidão -->
+  <path d="M51 64.5 61 74.5 87 48.5" stroke="url(#ce-accent)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ponto de foco central -->
+  <circle cx="96" cy="64" r="5" fill="#FDE68A"/>
+</svg>

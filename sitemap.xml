@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.algorstudio.com.br/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.algorstudio.com.br/"/>
@@ -19,6 +19,16 @@
       <image:loc>https://www.algorstudio.com.br/assets/images/pyexplorer-cover.webp</image:loc>
       <image:title>PyExplorer — Aprenda Python Jogando</image:title>
       <image:caption>Jogo educativo gamificado da ALGOR STUDIO para crianças e adolescentes aprenderem Python real no navegador via WebAssembly.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.algorstudio.com.br/assets/images/abntizador-cover.webp</image:loc>
+      <image:title>ABNTizador — Formatação ABNT, APA e Vancouver em Segundos</image:title>
+      <image:caption>Micro-SaaS da ALGOR STUDIO para formatação automática de trabalhos acadêmicos (TCCs, monografias e dissertações) com processamento 100% local via Web Workers.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.algorstudio.com.br/assets/images/calibrexam-cover.webp</image:loc>
+      <image:title>CalibrExam — Simulados de Certificação de TI com FSRS</image:title>
+      <image:caption>Plataforma global da ALGOR STUDIO de simulados de certificação de TI com dissecação de distratores, gatilhos de enunciado e repetição espaçada FSRS.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://www.algorstudio.com.br/assets/images/logickids-cover.webp</image:loc>

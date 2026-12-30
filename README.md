@@ -21,6 +21,8 @@ A **ALGOR STUDIO** é uma empresa independente de tecnologia focada em conceber,
 | Projeto | Categoria | Status | Tecnologias | Acesso |
 | :--- | :--- | :--- | :--- | :--- |
 | **[PyExplorer](https://pyexplorer.com.br)** | EduTech / Gamificação / WASM | `Em Produção` | React 19, Pyodide (WASM), Monaco Editor, PWA, Firebase | [pyexplorer.com.br](https://pyexplorer.com.br) |
+| **[ABNTizador](https://www.abntizador.com.br)** | Produtividade / Acadêmico / Privacidade | `Em Produção` | Next.js 14, TypeScript, Web Workers, docx, Redis, Mercado Pago | [abntizador.com.br](https://www.abntizador.com.br) |
+| **[CalibrExam](https://calibrexam.com)** | EduTech / Certificações de TI / FSRS | `Em Produção` | Next.js 15, React 19, Neon Postgres, ts-fsrs, Firebase Auth, Cloudflare Workers | [calibrexam.com](https://calibrexam.com) |
 | **[LogicKids](https://logickids.com.br)** | EduTech / Escolas (B2B) / Lógica | `Em Desenvolvimento` | Next.js 16, FastAPI, PostgreSQL, Blockly, Docker | [logickids.com.br](https://logickids.com.br) |
 | **Family Finance** | FinTech / IA / Gestão Patrimonial | `Em Desenvolvimento` | React 19, Gemini AI, Firebase, Recharts, Vite | Em breve |
 

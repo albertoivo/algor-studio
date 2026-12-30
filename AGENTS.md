@@ -31,6 +31,8 @@ Este arquivo define as diretrizes operacionais, restrições e padrões para qua
 Qualquer alteração ou exibição de projetos deve manter fidelidade aos dados oficiais dos projetos da ALGOR STUDIO:
 
 * **PyExplorer:** Jogo educativo gamificado para aprender Python nativo no navegador (WebAssembly/Pyodide, Turtle, 4 Sagas, 18 Mundos). Link de produção: `https://pyexplorer.com.br`.
+* **ABNTizador:** Micro-SaaS para formatação automática de TCCs, monografias e dissertações nas normas ABNT, APA e Vancouver com processamento 100% client-side via Web Workers. Link de produção: `https://www.abntizador.com.br`.
+* **CalibrExam:** Plataforma global de simulados de certificação de TI com dissecação de distratores, gatilhos de enunciado, repetição espaçada FSRS calibrada por confiança e alternância EN/PT. Link de produção: `https://calibrexam.com`.
 * **LogicKids:** Plataforma gamificada de programação em blocos e lógica computacional para escolas e instituições de ensino (Blockly + FastAPI + Next.js).
 * **Family-Finance:** Gestão de patrimônio e finanças familiares com o Conselho de Família IA (Gemini AI com conselheiros de Risco, Dividendos e Oportunidades).
 * **Iniciativas Futuras:** Seção de novos projetos em pesquisa e desenvolvimento (Algor Labs).
